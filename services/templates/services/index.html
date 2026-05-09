@@ -1,0 +1,79 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Services</title>
+
+    <link rel="stylesheet" href="{% static 'services/css/style.css' %}">
+</head>
+<body>
+
+    <section class="services-section">
+
+        <nav class="navbar">
+            <ul>
+                <li>HOME</li>
+                <li>ABOUT US</li>
+
+                <img src="{% static 'services/images/logo.png' %}" class="logo">
+
+                <li>MENU</li>
+                <li>PRICING</li>
+                <li>CONTACT</li>
+            </ul>
+        </nav>
+
+        <div class="cards">
+
+            <div class="card active">
+                <img src="{% static 'services/images/event.jpg' %}">
+                <h3>Full-Event Catering</h3>
+                <p>
+                    Monreal provides a complete dining experience
+                    with on-site staff and professional service for
+                    any occasion. From food preparation to clean-up,
+                    we handle all the details so you can enjoy your celebration.
+                </p>
+            </div>
+
+            <div class="card">
+                <img src="{% static 'services/images/buffet.jpg' %}">
+                <h3>Classic-Buffet Set Up</h3>
+                <p>
+                    Give your guests a variety of choices with Monreal’s elegant
+                    and organized buffet service. Monreal provides the food warmers
+                    and table styling to ensure a beautiful presentation and a
+                    smooth dining flow.
+                </p>
+            </div>
+
+            <div class="card">
+                <img src="{% static 'services/images/food.jpg' %}">
+                <h3>Packed-Meals</h3>
+                <p>
+                    Perfect for seminars and office meetings, Monreal’s solo boxes
+                    offer delicious, pre-portioned meals in convenient packaging.
+                    This is the ideal choice for quick, easy, and mess-free serving
+                    for any group size.
+                </p>
+            </div>
+
+            <div class="card">
+                <img src="{% static 'services/images/delivery.jpg' %}">
+                <h3>Party Tray Delivery</h3>
+                <p>
+                    Enjoy our signature dishes at home with Monreal’s convenient
+                    party tray delivery service. We prepare your favorite meals
+                    in large serving pans and deliver them hot and ready for your
+                    family or friends to enjoy.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+</body>
+</html>
